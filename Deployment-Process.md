@@ -12,4 +12,4 @@ The Digital Marketplace project uses GitHub flow software management process:
 ### CI/CD pipeline  
 ![CI/CD pipeline](https://github.com/bcgov/digital_marketplace/blob/ee1c180925ee0cc4a8d779495e59be8eef3275a9/docs/marketplace-pipeline-22-03-23.drawio.png?raw=true)
 
-For more information see [project documentatio](https://github.com/bcgov/digital_marketplace/blob/14b582045178de8936910b1e43abac2e98e66ece/README.md) and for details about the Helm deployment, see [helm deploy docs](https://github.com/bcgov/digital_marketplace/blob/14b582045178de8936910b1e43abac2e98e66ece/docs/HELM_DEPLOY.md).
+For more information see [project documentation](https://github.com/bcgov/digital_marketplace/blob/14b582045178de8936910b1e43abac2e98e66ece/README.md) and for details about the Helm deployment, see [helm deploy docs](https://github.com/bcgov/digital_marketplace/blob/14b582045178de8936910b1e43abac2e98e66ece/docs/HELM_DEPLOY.md).
